@@ -37,7 +37,7 @@ export async function load(): Promise<Db> {
 export async function save(db: Db, prevRev?: number): Promise<boolean> {
   const c = await col();
   const filter = prevRev === undefined ? { _id: DOC_ID } : { _id: DOC_ID, rev: prevRev };
-  const r = await c.replaceOne(filter, { ...db, _id: DOC_ID }, { upsert: prevRev === undefined });
+  const r = await c.replaceOne(filter, db, { upsert: prevRev === undefined });
   return r.matchedCount > 0 || r.upsertedCount > 0;
 }
 
