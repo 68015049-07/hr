@@ -1,0 +1,310 @@
+{
+  "rev": 16,
+  "seq": {
+    "EMP": 3,
+    "BH": 2,
+    "N": 11,
+    "F": 1,
+    "DR": 1,
+    "LOG": 1
+  },
+  "accounts": [
+    {
+      "username": "hr",
+      "password": "hr1234",
+      "role": "hr",
+      "name": "ฝ่ายทรัพยากรบุคคล"
+    },
+    {
+      "username": "manager",
+      "password": "manager1234",
+      "role": "manager",
+      "name": "ผู้บริหาร"
+    },
+    {
+      "username": "EMP-001",
+      "password": "1234",
+      "role": "user",
+      "name": "สมชาย ใจดี",
+      "employeeId": "EMP-001"
+    },
+    {
+      "username": "EMP-002",
+      "password": "1234",
+      "role": "user",
+      "name": "สมหญิง รักงาน",
+      "employeeId": "EMP-002"
+    },
+    {
+      "username": "EMP-003",
+      "password": "1234",
+      "role": "user",
+      "name": "วิชัย มั่นคง",
+      "employeeId": "EMP-003"
+    }
+  ],
+  "employees": [
+    {
+      "id": "EMP-001",
+      "name": "สมชาย ใจดี",
+      "department": "ฝ่ายผลิต",
+      "position": "พนักงานฝ่ายผลิต",
+      "contractType": "พนักงานประจำ",
+      "startDate": "2024-01-15",
+      "phone": "08x-xxx-1111",
+      "email": "emp-001@company.test",
+      "bank": "กสิกรไทย",
+      "bankAccount": "xxx-x-x1234-x",
+      "registeredAddress": "99/1 ม.3 ต.คลองหนึ่ง อ.คลองหลวง จ.ปทุมธานี",
+      "currentAddress": "99/1 ม.3 ต.คลองหนึ่ง อ.คลองหลวง จ.ปทุมธานี",
+      "province": "ปทุมธานี",
+      "familyMembers": 3,
+      "createdAt": "2026-11-27T16:54:07.001519Z"
+    },
+    {
+      "id": "EMP-002",
+      "name": "สมหญิง รักงาน",
+      "department": "ฝ่ายบัญชี",
+      "position": "เจ้าหน้าที่บัญชี",
+      "contractType": "พนักงานประจำ",
+      "startDate": "2024-01-15",
+      "phone": "08x-xxx-2222",
+      "email": "emp-002@company.test",
+      "bank": "ไทยพาณิชย์",
+      "bankAccount": "xxx-x-x5678-x",
+      "registeredAddress": "12 ถ.งามวงศ์วาน จ.นนทบุรี",
+      "currentAddress": "12 ถ.งามวงศ์วาน จ.นนทบุรี",
+      "province": "นนทบุรี",
+      "familyMembers": 3,
+      "createdAt": "2026-11-27T16:54:07.001519Z"
+    },
+    {
+      "id": "EMP-003",
+      "name": "วิชัย มั่นคง",
+      "department": "ฝ่ายไอที",
+      "position": "โปรแกรมเมอร์",
+      "contractType": "พนักงานประจำ",
+      "startDate": "2024-01-15",
+      "phone": "08x-xxx-3333",
+      "email": "emp-003@company.test",
+      "bank": "กรุงเทพ",
+      "bankAccount": "xxx-x-x9012-x",
+      "registeredAddress": "88 ถ.พหลโยธิน กรุงเทพฯ",
+      "currentAddress": "88 ถ.พหลโยธิน กรุงเทพฯ",
+      "province": "กรุงเทพมหานคร",
+      "familyMembers": 3,
+      "createdAt": "2026-11-27T16:54:07.001519Z"
+    }
+  ],
+  "forms": [
+    {
+      "disasterType": "อุทกภัย",
+      "round": "1/2569",
+      "title": "ช่วยเหลือพนักงานน้ำท่วม ปทุมธานี รอบ 1/2569",
+      "description": "สำหรับพนักงานที่บ้านอยู่ในพื้นที่ประกาศภัย จ.ปทุมธานี แนบรูปความเสียหาย",
+      "pool": 300000,
+      "openDate": "2026-11-27",
+      "closeDate": "2026-12-31",
+      "levels": [
+        {
+          "level": 1,
+          "label": "เสียหายเล็กน้อย",
+          "amount": 5000
+        },
+        {
+          "level": 2,
+          "label": "เสียหายปานกลาง",
+          "amount": 10000
+        },
+        {
+          "level": 3,
+          "label": "เสียหายหนัก",
+          "amount": 15000
+        }
+      ],
+      "id": "F-0001",
+      "status": "open",
+      "createdAt": "2026-11-27T16:56:10.973Z"
+    }
+  ],
+  "claims": [
+    {
+      "id": "DR-0001",
+      "type": "disaster",
+      "employeeId": "EMP-001",
+      "status": "approved",
+      "createdAt": "2026-11-27T16:57:19.058Z",
+      "updatedAt": "2026-11-27T16:58:50.027Z",
+      "formId": "F-0001",
+      "houseType": "บ้านของตนเอง",
+      "currentAddress": "99/1 ม.3 ต.คลองหนึ่ง อ.คลองหลวง จ.ปทุมธานี",
+      "impactFrom": "2026-11-20",
+      "impactTo": "2026-11-26",
+      "selfLevel": 2,
+      "description": "น้ำท่วมสูงประมาณ 80 ซม. ตู้เย็น ที่นอน และเฟอร์นิเจอร์ชั้นล่างเสียหาย ต้องย้ายไปพักบ้านญาติ",
+      "attachments": [
+        {
+          "name": "inside-house.png",
+          "label": "รูปภายในบ้าน",
+          "dataUrl": "data:image/jpeg;base64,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"
+        },
+        {
+          "name": "house-registration.png",
+          "label": "เอกสารที่อยู่",
+          "dataUrl": "data:image/jpeg;base64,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YYFMMlhgUwyWGBTDJYYFMMlhgUwyWGBTDJYYFMMlhgUwyWGBTDJYYFMMlhgUwyWGBTDJYYFMMlhgUwyWGBTDJYYFMMlhgUwyWGBTDJYYFMMlhgUwyWGBTDJYYFMMlhgUwyWGBTDJYYFMMlhgQwzXAz0uMiwzXAdGMiwzXAdGMiwzXAdGMiwzXAdGMiwzXAdGMiwzXAdGMiwzXAdGMiwzXAdGMiwzXAdGMiwzXAdGMiwzXAdGMiwzXAdGMiwzXAdGMiwzXAdGMiwzXAdGMiwzXAdGMiwzXAdGMiwzXAdGMiwzXAdGMiwzXAdGMiwzXAdGMiwzXAdGMiwzXAdGMiwzXAdGMiwzXAdGMiwzXAdGMiwzXAdGMiwzXAdGMiwzXAdGJYZIMKphkgCmGSAKYZIAphkgCmGSAKYZIAphkgCmGSAKYZIAphkgCmGSAKYZIAphkgCmGSAKYZIAphkgCmGSAKYZIAphkgCmGSAKYZIAphkgCmGSAKYZIAphkgCmGSAKYZIAphkgCmGSAJBLDAoEsMCgSwwKBLDAoEsMCgSwwKBLDAoEsMCgSwwKBLDAoEsMCgSwwKBLDAoEsMCgSwwKBLDAoEsMCgSwwKBLDAoEsMCgSwwKBLDAoEsMCgSwwKBLDAoEsMCgSwwKBLDAoEsMCgSwwJBLDCqBLDAoEsMCgSwwKBLDAoEsMCgSwwKBLDAoEsMCgSwwKBLDAoEsMCgSwwKBLDAoEsMCgSwwKBLDAoEsMCgSwwKBLDAoEsMCgSwwKBLDAoEsMCgSwwKBLDAoEsMCgSwwKBLDAoEsMCQSwwKBLDAoEsMCgSwwKBLDAoEsMCgSwwKBLDAoEsMCgSwwKBLDAoEsMCgSwwKBLDAoEsMCgSwwKBLDAoEsMCgSwwKBLDAoEsMCgSwwKBLDAoEsMCgSwwKBLDAoEsMCgSwwKBLDAoEsMCQSwyigSwwKBLDAoEsMCgSwwKBLDAoEsMCgSwwKBLDAoEsMCgSwwKBLDAoEsMCgSwwKBLDAoEsMCgSwwKBLDAoEsMCgSwwKBLDAoEsMCgSwwKBLDAoEsMCgSwwKBLDAoEsMCgSwwKBLDAkEsMgoEsMCgSwwKBLDAoEsMCgSwwKBLDAoEsMCgSwwKBLDAoEsMCgSwwKBLDAoEsMCgSwwKBLDAoEsMCgSwwKBLDAoEsMCgSwwKBLDAoEsMCgSwwKBLDAoEsMCgSwwKBLDAoEsMCgSwwJBxhgdBxhgdBxhgdBxhgdBxhgdBxhgdBxhgdBxhgdBxhgdBxhgdBxhgdBxhgdBxhgdBxhgdBxhgdBxhgdBxhgdBxhgdBxhgdBxhgdBxhgdBxhgdBxhgdBxhgdBxhgdBxhgdBxhgdBxhgdBxhgdBxhgf//Z"
+        }
+      ],
+      "hr": {
+        "level": 2,
+        "proposedAmount": 10000,
+        "checks": [
+          "ที่อยู่ตรงกับทะเบียน/เอกสารเช่า",
+          "อยู่ในพื้นที่ประกาศภัย",
+          "รูปหลักฐานชัดเจน",
+          "ยังไม่เคยยื่นรอบนี้"
+        ],
+        "note": "ที่อยู่ตรงทะเบียน อยู่ในพื้นที่ประกาศภัย รูปชัดเจน เสนอระดับ 2",
+        "at": "2026-11-27T16:58:11.408Z",
+        "by": "ฝ่ายทรัพยากรบุคคล"
+      },
+      "mgmt": {
+        "amount": 10000,
+        "note": "อนุมัติตาม HR เสนอ",
+        "at": "2026-11-27T16:58:50.027Z",
+        "by": "ผู้บริหาร",
+        "result": "approved"
+      }
+    }
+  ],
+  "edits": [],
+  "notices": [
+    {
+      "id": "N-000011",
+      "to": "hr",
+      "text": "ผู้บริหารอนุมัติ DR-0001 ฿10,000",
+      "at": "2026-11-27T16:58:50.027Z",
+      "read": false
+    },
+    {
+      "id": "N-000010",
+      "to": "EMP-001",
+      "text": "คำขอ DR-0001 ได้รับอนุมัติ ฿10,000 ระบบจะโอนเข้าบัญชีของคุณ",
+      "at": "2026-11-27T16:58:50.027Z",
+      "read": false
+    },
+    {
+      "id": "N-000009",
+      "to": "EMP-001",
+      "text": "คำขอ DR-0001 ผ่านการตรวจเอกสารแล้ว รอผู้บริหารอนุมัติ",
+      "at": "2026-11-27T16:58:11.408Z",
+      "read": false
+    },
+    {
+      "id": "N-000008",
+      "to": "manager",
+      "text": "คำขอ DR-0001 ผ่านการตรวจจาก HR รออนุมัติ ฿10,000",
+      "at": "2026-11-27T16:58:11.408Z",
+      "read": false
+    },
+    {
+      "id": "N-000007",
+      "to": "EMP-001",
+      "text": "ส่งคำขอ DR-0001 แล้ว รอ HR ตรวจสอบเอกสาร",
+      "at": "2026-11-27T16:57:19.058Z",
+      "read": false
+    },
+    {
+      "id": "N-000006",
+      "to": "hr",
+      "text": "คำขอภัยพิบัติ DR-0001 จาก สมชาย ใจดี รอตรวจสอบ",
+      "at": "2026-11-27T16:57:19.058Z",
+      "read": false
+    },
+    {
+      "id": "N-000005",
+      "to": "EMP-003",
+      "text": "เปิดรับคำขอ: ช่วยเหลือพนักงานน้ำท่วม ปทุมธานี รอบ 1/2569 (ถึง 31 ธ.ค. 2569)",
+      "at": "2026-11-27T16:56:10.973Z",
+      "read": false
+    },
+    {
+      "id": "N-000004",
+      "to": "EMP-002",
+      "text": "เปิดรับคำขอ: ช่วยเหลือพนักงานน้ำท่วม ปทุมธานี รอบ 1/2569 (ถึง 31 ธ.ค. 2569)",
+      "at": "2026-11-27T16:56:10.973Z",
+      "read": false
+    },
+    {
+      "id": "N-000003",
+      "to": "EMP-001",
+      "text": "เปิดรับคำขอ: ช่วยเหลือพนักงานน้ำท่วม ปทุมธานี รอบ 1/2569 (ถึง 31 ธ.ค. 2569)",
+      "at": "2026-11-27T16:56:10.973Z",
+      "read": true
+    },
+    {
+      "id": "N-000002",
+      "to": "hr",
+      "text": "ผู้บริหารปรับงบสวัสดิการทั่วไปเป็น ฿200,000",
+      "at": "2026-11-27T16:55:07.724Z",
+      "read": false
+    },
+    {
+      "id": "N-000001",
+      "to": "hr",
+      "text": "ผู้บริหารปรับงบภัยพิบัติเป็น ฿500,000",
+      "at": "2026-11-27T16:54:46.599Z",
+      "read": false
+    }
+  ],
+  "budget": {
+    "fiscalYear": "2569",
+    "disasterPool": 500000,
+    "disasterAnnualCap": 15000,
+    "welfarePool": 200000,
+    "welfareAnnualCap": 30000,
+    "selfPerVisit": 1000,
+    "selfMaxTimes": 30,
+    "familyOpd": 2000,
+    "familyIpd": 20000,
+    "familyYearCap": 30000
+  },
+  "disasterFunds": [
+    {
+      "id": "f-1795798474557",
+      "type": "อุทกภัย",
+      "round": "1/2569",
+      "amount": 300000
+    }
+  ],
+  "budgetLogs": [
+    {
+      "id": "BH-002",
+      "at": "2026-11-27T16:55:07.724Z",
+      "fundType": "welfare",
+      "title": "กองทุนสวัสดิการทั่วไป",
+      "amount": 200000,
+      "detail": "ค่ารักษาตนเอง: ฿1,000/ครั้ง (30 ครั้ง/ปี) | OPD ครอบครัว: ฿2,000 | IPD ครอบครัว: ฿20,000",
+      "by": "ผู้บริหาร"
+    },
+    {
+      "id": "BH-001",
+      "at": "2026-11-27T16:54:46.598Z",
+      "fundType": "disaster",
+      "title": "กองทุนช่วยเหลือภัยพิบัติ",
+      "amount": 500000,
+      "detail": "อุทกภัย รอบ 1/2569: ฿300,000",
+      "by": "ผู้บริหาร"
+    }
+  ],
+  "audit": [
+    {
+      "id": "LOG-0001",
+      "claimId": "DR-0001",
+      "result": "approved",
+      "amount": 10000,
+      "note": "อนุมัติตาม HR เสนอ",
+      "at": "2026-11-27T16:58:50.027Z",
+      "by": "ผู้บริหาร"
+    }
+  ]
+}
