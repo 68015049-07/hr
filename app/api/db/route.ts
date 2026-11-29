@@ -1,10 +1,11 @@
-import { NextResponse } from 'next/server';
+import { NextResponse, connection } from 'next/server';
 import { load, save, stripPasswords } from '@/lib/db/server';
 import type { Db } from '@/lib/db/types';
 
 // ฐานข้อมูลฝั่งเซิร์ฟเวอร์ — ทุกเครื่องที่เปิดเว็บเห็นข้อมูลชุดเดียวกัน
 
 export async function GET() {
+  await connection(); // บังคับให้ดึงข้อมูลสดทุกครั้ง ไม่แคชตอน build
   return NextResponse.json(stripPasswords(await load()), { headers: { 'Cache-Control': 'no-store' } });
 }
 
