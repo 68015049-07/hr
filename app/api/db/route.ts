@@ -2,7 +2,7 @@ import { NextResponse } from 'next/server';
 import { load, save, stripPasswords } from '@/lib/db/server';
 import type { Db } from '@/lib/db/types';
 
-// ฐานข้อมูลไฟล์ JSON ฝั่งเซิร์ฟเวอร์ — ทุกเครื่องที่เปิดเว็บเห็นข้อมูลชุดเดียวกัน
+// ฐานข้อมูลฝั่งเซิร์ฟเวอร์ — ทุกเครื่องที่เปิดเว็บเห็นข้อมูลชุดเดียวกัน
 
 export async function GET() {
   return NextResponse.json(stripPasswords(await load()), { headers: { 'Cache-Control': 'no-store' } });
@@ -21,6 +21,7 @@ export async function PUT(req: Request) {
     return { ...a, password: a.password || old?.password || '1234' };
   });
   const next: Db = { ...body, accounts, rev: current.rev + 1 };
-  await save(next);
+  const ok = await save(next, current.rev);
+  if (!ok) return NextResponse.json(stripPasswords(await load()), { status: 409 });
   return NextResponse.json(stripPasswords(next));
 }
